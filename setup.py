@@ -28,7 +28,7 @@ setup(
     ],
     setup_requires=['pytest-runner'],
     tests_require=[
-        'pytest==3.2.3',
+        'pytest==9.0.3',
     ],
     entry_points='''
         [console_scripts]
